@@ -390,8 +390,8 @@ The transcript files `.txt` are to make forced alignment tasks easier. The pronu
     
 # License
 
-The dataset is made available to the research community licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). 
+The dataset is made available to the research community licensed under the Creative Commons CC BY 4.0].
     
 # Contact
 
-Feel free to contact us at `hossep.dolatian@alumni.stonybrook.edu` if you have any questions or concerns. 
+Feel free to contact us at `hossep.dolatian@stonybrook.edu` if you have any questions or concerns. 
